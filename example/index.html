@@ -1,0 +1,22 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resolution clock audit</title>
+<style>
+body{margin:6vh auto;padding:0 5%;max-width:1060px;background:#f7f6f0;color:#173a38;font:16px system-ui}
+h1{font:clamp(32px,5vw,56px) Georgia;margin:25px 0 10px}a{color:inherit}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:2px;margin:32px 0}
+article{padding:22px;background:#123f3a;color:#d4eee6}strong{display:block;color:#f8dc8c;font-size:32px}
+div{overflow:auto}table{width:100%;border-collapse:collapse;background:white;font-size:14px}
+td,th{padding:14px;text-align:left;border-bottom:1px solid #ddd;white-space:nowrap}
+td:first-child{font-weight:700}th{background:#e2eae4}tr:hover{background:#fff7da}
+input{padding:12px;border:1px solid #9aa;margin-bottom:16px}
+</style>
+<a href="review.csv" download>Download CSV ↓</a><h1>Resolution clock audit</h1>2026-07-06 17:00 IST / 240 min / holidays none
+<section><article>Breach<strong>2</strong></article><article>Pending<strong>1</strong></article><article>Met<strong>3</strong></article><article>Review<strong>1</strong></article></section><input type="search" aria-label="Filter rows" placeholder="Filter rows…">
+<div><table><thead><tr><th>Verdict</th><th>Ticket</th><th>Last event</th><th>Active min</th><th>Paused min</th><th>Over min</th></tr></thead><tbody><tr><td>Met</td><td>T01</td><td>close</td><td>90</td><td>0</td><td>0</td></tr><tr><td>Met</td><td>T02</td><td>close</td><td>75</td><td>375</td><td>0</td></tr><tr><td>Breach</td><td>T03</td><td>close</td><td>241</td><td>0</td><td>1</td></tr><tr><td>Breach</td><td>T04</td><td>open</td><td>420</td><td>0</td><td>180</td></tr><tr><td>Pending</td><td>T05</td><td>open</td><td>60</td><td>0</td><td>0</td></tr><tr><td>Review</td><td>T06</td><td>Invalid sequence</td><td></td><td></td><td></td></tr><tr><td>Met</td><td>T07</td><td>close</td><td>240</td><td>0</td><td>0</td></tr></tbody></table></div>
+<p>Totals cover all rows.</p><script>
+document.querySelector('input').oninput = e => {
+  for (const row of document.querySelectorAll('tbody tr'))
+    row.hidden = !row.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase())
+}
+</script></html>

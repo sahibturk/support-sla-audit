@@ -1,0 +1,8 @@
+﻿Verdict,Ticket,Last event,Active min,Paused min,Over min
+Met,T01,close,90,0,0
+Met,T02,close,75,375,0
+Breach,T03,close,241,0,1
+Breach,T04,open,420,0,180
+Pending,T05,open,60,0,0
+Review,T06,Invalid sequence,,,
+Met,T07,close,240,0,0
